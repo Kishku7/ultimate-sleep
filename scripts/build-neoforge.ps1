@@ -50,7 +50,7 @@ $matrix = [ordered]@{
   # anonymous subclass HolderSet.emptyNamed returns), before any mod source is compiled. MDG 2.0.147
   # builds it clean -- bumped in NeoForge/26/gradle.properties.
   "26.3" = @{ mc="26.3";   neo="26.3.0.6-beta";  neoRange="[26.3.0-alpha,)";  mcRange="[26.3,26.4)"; pf="97" }
-  "26.4" = @{ mc="26.4";   neo="26.4.0.0-beta";  neoRange="[26.4.0-alpha,)";  mcRange="[26.4,26.5)"; pf="104" }
+  "26.4" = @{ mc="26.4";   neo="26.4.0.19-beta";  neoRange="[26.4.0-alpha,)";  mcRange="[26.4,26.5)"; pf="104" }
 }
 $modver = (Select-String -Path (Join-Path $cell26 "gradle.properties") -Pattern '^mod_version=(.+)$').Matches[0].Groups[1].Value
 foreach ($v in $matrix.Keys) {
